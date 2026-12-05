@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" width="1200" height="286" role="img" aria-label="30-Day Activity">
+  <defs>
+    <linearGradient id="ac-bg-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11141C"/>
+      <stop offset="100%" stop-color="#0B0D12"/>
+    </linearGradient>
+    <linearGradient id="ac-bd-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="bar-v-d" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#D6C2FF"/>
+      <stop offset="100%" stop-color="#C9E7FF"/>
+    </linearGradient>
+    <linearGradient id="bar-h-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C9E7FF"/>
+      <stop offset="60%" stop-color="#D6C2FF"/>
+      <stop offset="100%" stop-color="#A8DAFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Card: 30-Day Activity & 7-Day Sparkline -->
+  <rect x="0.75" y="0.75" width="586.5" height="284.5" rx="20" fill="url(#ac-bg-d)" stroke="url(#ac-bd-d)" stroke-width="1.2"/>
+  <text x="30" y="38" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500">30-Day Activity</text>
+  <rect x="498" y="21" width="62" height="24" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)"/>
+  <text x="529" y="37" text-anchor="middle" fill="#CFD6E6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">Live</text>
+
+  <text x="30" y="88" fill="#F5F6FA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="40" font-weight="600" letter-spacing="-1.2">206</text>
+  <text x="115" y="88" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="400">commits</text>
+
+  <g transform="translate(30, 106)">
+    <rect x="0" y="0" width="96" height="24" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)"/>
+    <text x="48" y="16" text-anchor="middle" fill="#CFD6E6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">24h · 17</text>
+    <rect x="104" y="0" width="90" height="24" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)"/>
+    <text x="149" y="16" text-anchor="middle" fill="#CFD6E6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">7d · 48</text>
+    <rect x="202" y="0" width="112" height="24" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)"/>
+    <text x="258" y="16" text-anchor="middle" fill="#CFD6E6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">Avg · 6.9/day</text>
+    <rect x="322" y="0" width="102" height="24" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)"/>
+    <text x="373" y="16" text-anchor="middle" fill="#CFD6E6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">27 repos</text>
+  </g>
+
+  <rect x="32" y="223" width="44" height="5" rx="2.5" fill="rgba(255,255,255,0.07)"/>
+  <text x="54" y="250" text-anchor="middle" fill="#666E82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Sun</text>
+  <text x="128" y="203" text-anchor="middle" fill="#CFD6E6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">4</text>
+  <rect x="106" y="210" width="44" height="18" rx="8" fill="url(#bar-v-d)"/>
+  <text x="128" y="250" text-anchor="middle" fill="#666E82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Mon</text>
+  <rect x="180" y="223" width="44" height="5" rx="2.5" fill="rgba(255,255,255,0.07)"/>
+  <text x="202" y="250" text-anchor="middle" fill="#666E82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Tue</text>
+  <rect x="254" y="223" width="44" height="5" rx="2.5" fill="rgba(255,255,255,0.07)"/>
+  <text x="276" y="250" text-anchor="middle" fill="#666E82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Wed</text>
+  <text x="350" y="181" text-anchor="middle" fill="#CFD6E6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">9</text>
+  <rect x="328" y="188" width="44" height="40" rx="8" fill="url(#bar-v-d)"/>
+  <text x="350" y="250" text-anchor="middle" fill="#666E82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Thu</text>
+  <rect x="402" y="223" width="44" height="5" rx="2.5" fill="rgba(255,255,255,0.07)"/>
+  <text x="424" y="250" text-anchor="middle" fill="#666E82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Fri</text>
+  <text x="498" y="145" text-anchor="middle" fill="#CFD6E6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">17</text>
+  <rect x="476" y="152" width="44" height="76" rx="8" fill="url(#bar-v-d)"/>
+  <text x="498" y="250" text-anchor="middle" fill="#666E82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Sat</text>
+
+  <!-- Right Card: Top Repositories -->
+  <rect x="612.75" y="0.75" width="586.5" height="284.5" rx="20" fill="url(#ac-bg-d)" stroke="url(#ac-bd-d)" stroke-width="1.2"/>
+  <text x="640" y="38" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500">Top Repositories</text>
+  <text x="1166" y="38" text-anchor="end" fill="#666E82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12">Last 30 days</text>
+
+  <text x="640" y="84" fill="#F5F6FA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="500">Liquid-Monet</text>
+  <rect x="875" y="74" width="235" height="9" rx="4.5" fill="rgba(255,255,255,0.07)"/>
+  <rect x="875" y="74" width="235" height="9" rx="4.5" fill="url(#bar-h-d)"/>
+  <text x="1166" y="84" text-anchor="end" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="500">48</text>
+  <text x="640" y="122" fill="#F5F6FA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="500">multiplatform-app</text>
+  <rect x="875" y="112" width="235" height="9" rx="4.5" fill="rgba(255,255,255,0.07)"/>
+  <rect x="875" y="112" width="152" height="9" rx="4.5" fill="url(#bar-h-d)"/>
+  <text x="1166" y="122" text-anchor="end" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="500">31</text>
+  <text x="640" y="160" fill="#F5F6FA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="500">doc-engine-sdk</text>
+  <rect x="875" y="150" width="235" height="9" rx="4.5" fill="rgba(255,255,255,0.07)"/>
+  <rect x="875" y="150" width="69" height="9" rx="4.5" fill="url(#bar-h-d)"/>
+  <text x="1166" y="160" text-anchor="end" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="500">14</text>
+  <text x="640" y="198" fill="#F5F6FA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="500">project-handbook</text>
+  <rect x="875" y="188" width="235" height="9" rx="4.5" fill="rgba(255,255,255,0.07)"/>
+  <rect x="875" y="188" width="59" height="9" rx="4.5" fill="url(#bar-h-d)"/>
+  <text x="1166" y="198" text-anchor="end" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="500">12</text>
+  <text x="640" y="236" fill="#F5F6FA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="500">ui-sdk-kmp</text>
+  <rect x="875" y="226" width="235" height="9" rx="4.5" fill="rgba(255,255,255,0.07)"/>
+  <rect x="875" y="226" width="44" height="9" rx="4.5" fill="url(#bar-h-d)"/>
+  <text x="1166" y="236" text-anchor="end" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="500">9</text>
+
+  <text x="1166" y="264" text-anchor="end" fill="#666E82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5">Latest commit 2026-12-05 15:49 UTC</text>
+</svg>
