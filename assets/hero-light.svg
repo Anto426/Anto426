@@ -1,0 +1,60 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Anto426">
+  <defs>
+    <linearGradient id="ph-bg-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F7F8FB"/>
+      <stop offset="100%" stop-color="#F2F4FA"/>
+    </linearGradient>
+    <linearGradient id="ph-bd-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1016" stop-opacity="0.10"/>
+      <stop offset="45%" stop-color="#5B7CFA" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0E1016" stop-opacity="0.06"/>
+    </linearGradient>
+    <radialGradient id="ph-aura-l" cx="50%" cy="24%" r="52%">
+      <stop offset="0%" stop-color="#5B7CFA" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#8A6EF3" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F7F8FB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ph-clip-l"><rect x="1" y="1" width="1198" height="298" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#ph-clip-l)">
+    <rect x="1" y="1" width="1198" height="298" rx="24" fill="url(#ph-bg-l)"/>
+    <ellipse cx="600" cy="80" rx="540" ry="175" fill="url(#ph-aura-l)"/>
+
+    <!-- Eyebrow -->
+    <text x="600" y="68" text-anchor="middle" fill="#4F576A"
+          font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif"
+          font-size="14" font-weight="500" letter-spacing="0.4">アントネッロ  ·  Italy</text>
+
+    <!-- Display Name -->
+    <text x="600" y="128" text-anchor="middle" fill="#0E1016"
+          font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif"
+          font-size="52" font-weight="600" letter-spacing="-1.6">Anto426</text>
+
+    <!-- Crisp Bio -->
+    <text x="600" y="172" text-anchor="middle" fill="#596070"
+          font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif"
+          font-size="18" font-weight="400" letter-spacing="-0.1">Software developer building Kotlin &amp; Rust SDKs, fluid UI libraries, and Linux desktop tools.</text>
+
+    <!-- 5 Centered Stack Pills (total width = 558, offset = 321) -->
+    <g transform="translate(321, 214)">
+      <rect x="0" y="0" width="126" height="32" rx="16" fill="rgba(14,16,22,0.04)" stroke="rgba(14,16,22,0.10)" stroke-width="1"/>
+      <text x="63" y="20.5" text-anchor="middle" fill="#282D3B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500">Kotlin &amp; KMP</text>
+
+      <rect x="138" y="0" width="76" height="32" rx="16" fill="rgba(14,16,22,0.04)" stroke="rgba(14,16,22,0.10)" stroke-width="1"/>
+      <text x="176" y="20.5" text-anchor="middle" fill="#282D3B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500">Rust</text>
+
+      <rect x="226" y="0" width="112" height="32" rx="16" fill="rgba(14,16,22,0.04)" stroke="rgba(14,16,22,0.10)" stroke-width="1"/>
+      <text x="282" y="20.5" text-anchor="middle" fill="#282D3B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500">TypeScript</text>
+
+      <rect x="350" y="0" width="88" height="32" rx="16" fill="rgba(14,16,22,0.04)" stroke="rgba(14,16,22,0.10)" stroke-width="1"/>
+      <text x="394" y="20.5" text-anchor="middle" fill="#282D3B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500">Python</text>
+
+      <rect x="450" y="0" width="108" height="32" rx="16" fill="rgba(14,16,22,0.04)" stroke="rgba(14,16,22,0.10)" stroke-width="1"/>
+      <text x="504" y="20.5" text-anchor="middle" fill="#282D3B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500">Arch Linux</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="298" rx="24" fill="none" stroke="url(#ph-bd-l)" stroke-width="1.25"/>
+</svg>
