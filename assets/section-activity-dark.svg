@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-label="Activity">
+  <defs>
+    <linearGradient id="div-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="85%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <text x="4" y="18.5" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600" letter-spacing="-0.1">Activity</text>
+  <line x1="80" y1="14" x2="1198" y2="14" stroke="url(#div-d)" stroke-width="1"/>
+</svg>
