@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 156" width="600" height="156" role="img" aria-label="Dynamic-Island">
+  <defs>
+    <linearGradient id="rc-bg-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11141C"/>
+      <stop offset="100%" stop-color="#0B0D12"/>
+    </linearGradient>
+    <linearGradient id="rc-bd-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(12, 0)">
+    <rect x="0.75" y="0.75" width="586.5" height="154.5" rx="20" fill="url(#rc-bg-d)" stroke="url(#rc-bd-d)" stroke-width="1.2"/>
+
+    <path d="M 552 34 L 562 24 M 554 24 L 562 24 L 562 32" fill="none" stroke="#7D8599" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="28" y="44" fill="#F5F6FA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="600" letter-spacing="-0.4">Dynamic-Island</text>
+
+    <rect x="28" y="57" width="76" height="24" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+    <circle cx="42" cy="69" r="3.6" fill="#C9E7FF"/>
+    <text x="53" y="73.2" fill="#CFD6E6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Kotlin</text>
+    <rect x="112" y="57" width="56" height="24" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+    <polygon points="126,63.2 127.6,67.1 131.8,67.4 128.6,70.1 129.6,74.2 126,72 122.4,74.2 123.4,70.1 120.2,67.4 124.4,67.1" fill="#F5D99B"/>
+    <text x="137" y="73.2" fill="#CFD6E6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">7</text>
+
+    <text x="28" y="109" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="14.5">Open-source project maintained under this organization.</text>
+    <text x="28" y="130" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="14.5"></text>
+  </g>
+</svg>

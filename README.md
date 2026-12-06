@@ -4,14 +4,16 @@
 
 <br />
 
-<p align="center">
-  <a href="https://github.com/Anto426-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-org-anto-dark.svg?v=1638c2a2" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-org-anto-light.svg?v=1638c2a2" /><img alt="Anto426-Project" src="./assets/card-org-anto-dark.svg?v=1638c2a2" width="49%" /></picture></a>
-  &nbsp;
-  <a href="https://github.com/Arch-repo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-org-arch-dark.svg?v=4e462839" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-org-arch-light.svg?v=4e462839" /><img alt="Arch-repo" src="./assets/card-org-arch-dark.svg?v=4e462839" width="49%" /></picture></a>
-</p>
+<p align="center"><a href="https://github.com/Anto426-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-org-anto-dark.svg?v=94d28a54" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-org-anto-light.svg?v=94d28a54" /><img alt="Anto426-Project" src="./assets/card-org-anto-dark.svg?v=94d28a54" width="49.8%" /></picture></a><a href="https://github.com/Arch-repo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-org-arch-dark.svg?v=81703d82" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-org-arch-light.svg?v=81703d82" /><img alt="Arch-repo" src="./assets/card-org-arch-dark.svg?v=81703d82" width="49.8%" /></picture></a></p>
+
+<br />
+
+<p align="center"><a href="https://github.com/Anto426/AdAway-but-Monet"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-anto426-adaway-but-monet-dark.svg?v=92d98a7b" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-anto426-adaway-but-monet-light.svg?v=92d98a7b" /><img alt="AdAway-but-Monet" src="./assets/repo-anto426-adaway-but-monet-dark.svg?v=92d98a7b" width="49.8%" /></picture></a><a href="https://github.com/Anto426/Dynamic-Island"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-anto426-dynamic-island-dark.svg?v=83c45b06" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-anto426-dynamic-island-light.svg?v=83c45b06" /><img alt="Dynamic-Island" src="./assets/repo-anto426-dynamic-island-dark.svg?v=83c45b06" width="49.8%" /></picture></a></p>
+
+<p align="center"><a href="https://github.com/Anto426-Project/Liquid-Monet"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-anto426-project-liquid-monet-dark.svg?v=55bb4eef" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-anto426-project-liquid-monet-light.svg?v=55bb4eef" /><img alt="Liquid-Monet" src="./assets/repo-anto426-project-liquid-monet-dark.svg?v=55bb4eef" width="49.8%" /></picture></a><a href="https://github.com/Anto426/GloSdk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-anto426-glosdk-dark.svg?v=4cfc3398" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-anto426-glosdk-light.svg?v=4cfc3398" /><img alt="GloSdk" src="./assets/repo-anto426-glosdk-dark.svg?v=4cfc3398" width="49.8%" /></picture></a></p>
 
 <br />
 
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg?v=143889da" /><source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=143889da" /><img alt="Activity" src="./assets/activity-dark.svg?v=143889da" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg?v=f4e0b1b1" /><source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=f4e0b1b1" /><img alt="Activity" src="./assets/activity-dark.svg?v=f4e0b1b1" width="100%" /></picture>
 </div>
