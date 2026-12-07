@@ -25,5 +25,5 @@
 </div>
 
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg?v=7799daca" /><source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=7799daca" /><img alt="Activity" src="./assets/activity-dark.svg?v=7799daca" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg?v=382f1e5b" /><source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=382f1e5b" /><img alt="Activity" src="./assets/activity-dark.svg?v=382f1e5b" width="100%" /></picture>
 </div>
