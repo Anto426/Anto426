@@ -16,7 +16,7 @@
 
 <p align="center"><a href="https://github.com/Anto426/AdAway-but-Monet"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-anto426-adaway-but-monet-dark.svg?v=92d98a7b" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-anto426-adaway-but-monet-light.svg?v=92d98a7b" /><img alt="AdAway-but-Monet" src="./assets/repo-anto426-adaway-but-monet-dark.svg?v=92d98a7b" width="49.8%" /></picture></a><a href="https://github.com/Anto426/Dynamic-Island"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-anto426-dynamic-island-dark.svg?v=6ccadb40" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-anto426-dynamic-island-light.svg?v=6ccadb40" /><img alt="Dynamic-Island" src="./assets/repo-anto426-dynamic-island-dark.svg?v=6ccadb40" width="49.8%" /></picture></a></p>
 
-<p align="center"><a href="https://github.com/Anto426-Project/Liquid-Monet"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-anto426-project-liquid-monet-dark.svg?v=55bb4eef" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-anto426-project-liquid-monet-light.svg?v=55bb4eef" /><img alt="Liquid-Monet" src="./assets/repo-anto426-project-liquid-monet-dark.svg?v=55bb4eef" width="49.8%" /></picture></a><a href="https://github.com/Anto426/GloSdk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-anto426-glosdk-dark.svg?v=a3174d44" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-anto426-glosdk-light.svg?v=a3174d44" /><img alt="GloSdk" src="./assets/repo-anto426-glosdk-dark.svg?v=a3174d44" width="49.8%" /></picture></a></p>
+<p align="center"><a href="https://github.com/Anto426-Project/Liquid-Monet"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-anto426-project-liquid-monet-dark.svg?v=5ce3fbbd" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-anto426-project-liquid-monet-light.svg?v=5ce3fbbd" /><img alt="Liquid-Monet" src="./assets/repo-anto426-project-liquid-monet-dark.svg?v=5ce3fbbd" width="49.8%" /></picture></a><a href="https://github.com/Anto426/GloSdk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-anto426-glosdk-dark.svg?v=a3174d44" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-anto426-glosdk-light.svg?v=a3174d44" /><img alt="GloSdk" src="./assets/repo-anto426-glosdk-dark.svg?v=a3174d44" width="49.8%" /></picture></a></p>
 
 <br />
 
@@ -25,5 +25,5 @@
 </div>
 
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg?v=b655b4ae" /><source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=b655b4ae" /><img alt="Activity" src="./assets/activity-dark.svg?v=b655b4ae" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg?v=7799daca" /><source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=7799daca" /><img alt="Activity" src="./assets/activity-dark.svg?v=7799daca" width="100%" /></picture>
 </div>
